@@ -9,7 +9,7 @@
 * Tener una interfaz funcional.
 
 # Casos de uso
-![usecase](https://github.com/LeandroAntunez/StellaArgentum-doc/blob/main/UseCaseDiagram1.jpg)
+![UserCase](https://github.com/LeandroAntunez/StellaArgentum-doc/blob/main/UseCaseDiagram1.png)
 
 * **Combatir con enemigos:** El jugador puede combatir con el enemigo usando sus armas y magias. Con cierta cantidad de golpes dados, el enemigo es destruido. Pero, este ultimo tambien puede atacar al jugador, dañandolo y matandolo, momento en el cual se termina el juego.
 * **Beber pociones:** El jugador puede beber pociones de salud para recuperar su vida, y tambien puede beber de mana para recuperar su magia.
