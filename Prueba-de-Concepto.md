@@ -12,8 +12,7 @@ Realizar un videojuego de rol, en el que lleva a los participantes a asumir un p
 * Ambientación en un bosque.
 
 ## Caso de uso
-
-![usercase](https://github.com/LeandroAntunez/StellaArgentum-doc/blob/main/POCUserCase.jpg)
+![UserCase](https://github.com/LeandroAntunez/StellaArgentum-doc/blob/main/POCUserCase.png)
 
 ## Desarrollo
 
