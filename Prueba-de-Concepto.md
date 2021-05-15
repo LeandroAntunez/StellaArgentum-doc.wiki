@@ -11,6 +11,10 @@ Realizar un videojuego de rol, en el que lleva a los participantes a asumir un p
 * Interfaz básica del personaje.
 * Ambientación en un bosque.
 
+## Caso de uso
+
+![usercase](https://github.com/LeandroAntunez/StellaArgentum-doc/blob/main/POCUserCase.jpg)
+
 ## Desarrollo
 
 El proyecto abarca la creación de una idea para un videojuego, pasando por el proceso de game design, donde se desarrollara la idea, obteniendo un guion, se especificaran el alcance, mecánicas del juego y que dinámicas se generaran, los flujos de partida, los controles del juego, las sensaciones a transmitir durante el juego, los personajes y su trasfondo psicológico y los distintos niveles que aparecerán durante el juego.
