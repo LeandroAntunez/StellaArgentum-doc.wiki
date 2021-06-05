@@ -1,7 +1,5 @@
 # Nuevas funcionalidades
 
-# Nuevas funcionalidades
-
 * Guardar Partida.
 * Continuar Partida.
 * Cargar partida seleccionada.
